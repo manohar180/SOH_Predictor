@@ -1,5 +1,8 @@
 🔋 Battery State of Health Prediction (EV Battery)
 
+### ✅ Live Demo  
+https://huggingface.co/spaces/manohar18/SOH-Predictor
+
 This project predicts the State of Health (SOH) of an Electric Vehicle battery using Machine Learning.
 User enters real time battery & motor sensor parameters → model predicts SOH instantly.
 
@@ -21,10 +24,6 @@ Libraries	sklearn, numpy, pickle
 ├── app.py
 ├── requirements.txt
 └── README.md
-
-📡 Live Demo Link
-👉 [<copy this link and paste in your browser to see live demo>](https://huggingface.co/spaces/manohar18/SOH-Predictor)
-
 
 🔢 Input Features Used
 Feature
